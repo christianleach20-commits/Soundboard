@@ -1,16 +1,24 @@
-# React + Vite
+# 🎵 Meme Soundboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A meme soundboard in the browser. All 31 built-in sounds (air horn, sad trombone, boom, bruh, bonk, fart, and more) are synthesized live with the Web Audio API, so there are no audio files to download.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **31 synthesized sounds** in 5 categories: Reactions, Fails, Wins, Effects, Chaos
+- **Add your own clips**: upload any audio file (up to 5 MB). Clips are saved in your browser (IndexedDB) and are never uploaded anywhere.
+- **Keyboard shortcuts**: `1`–`0`, `Q`–`P`, `A`–`L`, `Z`–`M` play the sounds shown; `Space`/`Esc` stops everything; `Enter` plays a random one
+- **Favorites**, search, category tabs, a master volume control, and Stop all
+- Responsive layout for phones
 
-## React Compiler
+## Develop
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+npm install
+npm run dev      # local dev server
+npm run build    # production build in dist/
+npm run lint
+```
 
-## Expanding the ESLint configuration
+## Deploy
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+`.github/workflows/deploy.yml` builds the app and publishes `dist/` to GitHub Pages on every push to the default branch. In the repo's **Settings → Pages**, set **Source** to **GitHub Actions**.
